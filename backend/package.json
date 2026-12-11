@@ -1,0 +1,19 @@
+{
+  "name": "telegram-group-manager-backend",
+  "version": "1.0.0",
+  "description": "Telegram guruh a'zolarini yig'ish, filtrlash, PDF qilish va o'chirish backend xizmati",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "login": "node login.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^9.11.2",
+    "pdfkit": "^0.16.0",
+    "telegram": "^2.26.15"
+  }
+}

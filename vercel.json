@@ -1,0 +1,32 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/upload/file/:path*",
+      "destination": "https://specialuniform.website/api/upload/file/:path*"
+    },
+    {
+      "source": "/settings/:path*",
+      "destination": "https://specialuniform.website/settings/:path*"
+    },
+    {
+      "source": "/banners/:path*",
+      "destination": "https://specialuniform.website/banners/:path*"
+    },
+    {
+      "source": "/products/:path*",
+      "destination": "https://specialuniform.website/products/:path*"
+    },
+    {
+      "source": "/categories/:path*",
+      "destination": "https://specialuniform.website/categories/:path*"
+    },
+    {
+      "source": "/general/:path*",
+      "destination": "https://specialuniform.website/general/:path*"
+    },
+    {
+      "source": "/videos/:path*",
+      "destination": "https://specialuniform.website/videos/:path*"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "userId": "1001",
+    "groupId": "-100123456",
+    "groupTitle": "Biznes Guruh",
+    "firstName": "Ali",
+    "lastName": "Valiyev",
+    "username": "alivaliyev",
+    "phone": null,
+    "category": "username"
+  },
+  {
+    "userId": "1002",
+    "groupId": "-100123456",
+    "groupTitle": "Biznes Guruh",
+    "firstName": "Hasan",
+    "lastName": "Husanov",
+    "username": null,
+    "phone": "998901234567",
+    "category": "phone"
+  },
+  {
+    "userId": "1003",
+    "groupId": "-100123456",
+    "groupTitle": "Biznes Guruh",
+    "firstName": "Anvar",
+    "lastName": "",
+    "username": null,
+    "phone": null,
+    "category": "hidden"
+  }
+]
